@@ -57,16 +57,19 @@ If you encounter any issues, feel free to open an issue on GitHub.
 
 Enjoy your new dealership experience!
 
-<img width="2559" height="1439" alt="Képernyőkép 2026-12-22 233852" src="https://github.com/user-attachments/assets/0e67aa7d-e0f8-43cf-8cb6-6f43da15ed3f" />
-<img width="2559" height="1439" alt="Képernyőkép 2026-12-22 233253" src="https://github.com/user-attachments/assets/2dbaf85e-9ec4-4a23-9bb4-78a2ecb36b4f" />
-<img width="1102" height="808" alt="Képernyőkép 2026-12-22 233236" src="https://github.com/user-attachments/assets/e7450adc-03f9-4d03-8486-46e6171adadd" />
-<img width="2559" height="1439" alt="Képernyőkép 2026-12-22 233227" src="https://github.com/user-attachments/assets/35c8d39b-7ba5-45d2-ad56-a370f9dfb3d3" />
-<img width="2559" height="1439" alt="Képernyőkép 2026-12-22 233220" src="https://github.com/user-attachments/assets/28a7b546-f0d7-4753-904f-8565467e6850" />
-<img width="1735" height="366" alt="Képernyőkép 2026-12-22 233207" src="https://github.com/user-attachments/assets/2ce9f1d1-063e-4c92-b3d5-d6af1970d0b2" />
-<img width="2559" height="1439" alt="Képernyőkép 2026-12-22 233158" src="https://github.com/user-attachments/assets/d795cae2-5a9f-45c5-9cab-432c48594b4c" />
-<img width="494" height="711" alt="Képernyőkép 2026-12-22 233150" src="https://github.com/user-attachments/assets/3aa0f604-1993-4b54-bcbb-648c3957b3db" />
-<img width="2559" height="1439" alt="Képernyőkép 2026-12-22 233140" src="https://github.com/user-attachments/assets/cd24fcd3-c23f-46af-a3c0-230f121fc841" />
-<img width="2551" height="1439" alt="Képernyőkép 2026-12-22 233130" src="https://github.com/user-attachments/assets/732c2fec-1acf-45a4-ad71-61d3fa4d5d52" />
+<img width="2559" height="1439" alt="Képernyőkép 2026-12-23 182758" src="https://github.com/user-attachments/assets/016bdb0e-1d5b-4dbe-afb4-0f18980f689e" />
+<img width="2554" height="1439" alt="Képernyőkép 2026-12-23 182738" src="https://github.com/user-attachments/assets/41a44914-0b03-470c-87fd-0e1abb899bde" />
+<img width="2559" height="1439" alt="Képernyőkép 2026-12-23 182729" src="https://github.com/user-attachments/assets/5c1e3645-8bf9-447f-a863-aaf74870acc7" />
+<img width="2559" height="1439" alt="Képernyőkép 2026-12-23 182716" src="https://github.com/user-attachments/assets/8b4812cb-f492-44e9-b650-f9b67af285d8" />
+<img width="2559" height="1439" alt="Képernyőkép 2026-12-23 182658" src="https://github.com/user-attachments/assets/fabdabe8-1111-4480-a324-4759945f35a0" />
+<img width="2559" height="1439" alt="Képernyőkép 2026-12-23 182625" src="https://github.com/user-attachments/assets/16b4eb94-dc67-4c7a-9102-7f525585cb0d" />
+<img width="1592" height="762" alt="Képernyőkép 2026-12-23 182615" src="https://github.com/user-attachments/assets/47f3b4d1-0fc5-4fa7-b348-5bbad884daa1" />
+<img width="2557" height="1439" alt="Képernyőkép 2026-12-23 182611" src="https://github.com/user-attachments/assets/723482b7-1562-45eb-8b5e-78ed4123776e" />
+<img width="479" height="1229" alt="Képernyőkép 2026-12-23 182530" src="https://github.com/user-attachments/assets/a4325c21-1474-4ac2-90f9-8d7aaf44e049" />
+<img width="1712" height="1439" alt="Képernyőkép 2026-12-23 182521" src="https://github.com/user-attachments/assets/08938e6a-f8b8-4b7e-a50c-3b0dc022aa66" />
+<img width="2559" height="1439" alt="Képernyőkép 2026-12-23 182424" src="https://github.com/user-attachments/assets/5436dd78-9982-4638-863f-8a4a26a27b8e" />
+<img width="2558" height="1439" alt="Képernyőkép 2026-12-23 182415" src="https://github.com/user-attachments/assets/e8164f07-4dad-4898-97a7-a93382b19183" />
+
 
 
 Fun fact
